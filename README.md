@@ -42,7 +42,7 @@ Uhlendorff, S., Fulek, R., Eimler, J., Pein-Hackelbusch, M. and Frahm, B. *Datas
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I did not create the data. My work selects, graphs and analyses part of it, without changing the original measured values.
 
 ## AI Assistance
-AI assistance was used for guidance, code examples and editing, including this README. I ran the analysis and reviewed the results to learn how it works.
+AI assistance was used for guidance, code examples and editing. I ran the analysis and reviewed the results to learn how it works.
 
 ## Author
 **Akpah Ojochegbe Dorothy**, BSc Biotechnology
