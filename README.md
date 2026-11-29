@@ -2,13 +2,14 @@
 
 I am a biotechnology graduate interested in how cells are grown to make medicines. In this portfolio, I am building my skills in using Python to study bioprocess data, with the goal of also applying machine learning.
 
-## Project 1: CHO Cell Growth Analysis (in progress)
+## Project 1: CHO Cell Growth Analysis (Experiment 1)
 
 **Question:** How did living cell density change over time in two reactors?
 
 Chinese hamster ovary (CHO) cells are widely used to make protein medicines. This project explores Experiment 1, a batch culture, from a public CHO cell culture dataset.
 
 ### What I have done
+- Added error bars showing mean ± SEM
 - Loaded cell culture data with pandas
 - Graphed viable (living) cell density over time with Matplotlib
 - Compared two reactors
@@ -25,7 +26,8 @@ Chinese hamster ovary (CHO) cells are widely used to make protein medicines. Thi
 - This analysis covers only two reactors in one experiment.
 - The growth rate uses only two time points and applies to Reactor 1.
 - The growth graphs do not explain why the reactors behaved differently. This needs further investigation.
-- The graphs do not yet show measurement uncertainty (SEM).
+- Error bars show mean ± SEM as supplied in the dataset. I have not yet checked what repeated measurements the SEM was calculated from.
+- No statistical test was used to compare the reactors.
 
 ## Tools
 Python, pandas, NumPy, Matplotlib and Google Colab
